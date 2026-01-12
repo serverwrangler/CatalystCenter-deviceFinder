@@ -1,0 +1,19 @@
+services:
+  devicefinder:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: devicefinder
+    ports:
+      - "8080:80"
+    env_file:
+      - .env
+    environment:
+      DNAC_TOKEN_CACHE_FILE: "/var/www/html/storage/dnac_token_cache.json"
+      DNAC_VERIFY_TLS: "${DNAC_VERIFY_TLS:-true}"
+    volumes:
+      - devicefinder_cache:/var/www/html/storage
+    restart: unless-stopped
+
+volumes:
+  devicefinder_cache:
