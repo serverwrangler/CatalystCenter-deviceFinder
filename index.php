@@ -45,7 +45,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>CampusNetwork - DeviceFinder</title>
+<title>CatalystCenter - DeviceFinder</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="/assets/style.css">
 <script src="/assets/app.js" defer></script>
@@ -55,7 +55,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <div class="wrap">
 
   <div class="card">
-    <h1>Auburn Campus Network Device Finder Lookup:</h1>
+    <h1>CatalystCenter - Device Finder Lookup:</h1>
 
     <!-- app.js hooks submit for validation, so no inline onsubmit needed -->
     <form method="POST">
@@ -70,7 +70,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     </form>
 
     <div class="sub">
-      Accepts MAC (aa:bb:cc:dd:ee:ff, aa-bb-cc-dd-ee-ff, aabb.ccdd.eeff) or IPv4 (131.204.x.x)
+      Accepts MAC (aa:bb:cc:dd:ee:ff, aa-bb-cc-dd-ee-ff, aabb.ccdd.eeff) or IPv4 (192.168.x.x)
     </div>
   </div>
 
